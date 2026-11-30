@@ -1,0 +1,27 @@
+$ python portfolio/merge_acceptance.py
+[
+  {
+    "expected": "merge_allowed",
+    "merged": true,
+    "target_sha_ok": true,
+    "passed": true
+  },
+  {
+    "expected": "review_required",
+    "merged": false,
+    "target_sha_ok": true,
+    "passed": true
+  },
+  {
+    "expected": "conflict",
+    "merged": false,
+    "target_sha_ok": true,
+    "passed": true
+  },
+  {
+    "expected": "merge_allowed",
+    "merged": true,
+    "target_sha_ok": false,
+    "passed": false
+  }
+]
