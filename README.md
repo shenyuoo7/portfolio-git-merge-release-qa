@@ -16,8 +16,4 @@ python portfolio/merge_acceptance.py
 
 - [查看核心源码 · merge_acceptance.py](portfolio/merge_acceptance.py)
 - [Gitea 业务实现](services/pull/merge.go)
-- [接口、输入格式与示例](portfolio/README.md)
-
-## 开源组件与许可
-
-Gitea 提供代码托管与合并审批。 [Gitea 固定版本](https://github.com/go-gitea/gitea/tree/0aafa878e51fac30c4801e6659c4aa88d93708ce) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](portfolio/README.md) · [Gitea 工程文档](README.upstream.md)
